@@ -129,41 +129,6 @@ Open:
 
 ```text
 http://localhost/client-management-system
-```
-
----
-
-# 📸 Screenshots
-
-## Login Screen
-
-Add screenshot here:
-
-```text
-assets/screenshots/login.png
-```
-
----
-
-## Dashboard
-
-Add screenshot here:
-
-```text
-assets/screenshots/dashboard.png
-```
-
----
-
-## Client List
-
-Add screenshot here:
-
-```text
-assets/screenshots/clients.png
-```
-
----
 
 # 📚 What I Learned
 
